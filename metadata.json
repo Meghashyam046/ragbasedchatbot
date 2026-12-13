@@ -1,0 +1,6 @@
+{
+  "name": "DatasetRAG",
+  "description": "RAG-based dataset chatbot with semantic vector retrieval, similarity threshold filtering, and strictly grounded LLM answering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
